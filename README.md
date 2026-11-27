@@ -9,7 +9,7 @@ is reduced to editing the spec and implementing your API change once with automa
 
 Vendor it or install with pip:
 ```bash
-pip install git+https://github.com/benn-herrera/docdicer
+pip install git+https://github.com/benn-herrera/langxyne
 ```
 
 ## Developer

@@ -66,4 +66,4 @@ agents:
   @command -v devpro > /dev/null || { echo 'devpro not installed. run `brew install benn-herrera/tap/devpro`' >&2; exit 1; }
   devpro install .
 
-import? '.opencode/plugins/devpro/skills/docdicer/tools/runner-snippets/docdicer.just'
+import? '.claude/skills/devpro/tools/runner-snippets/devpro.just'
